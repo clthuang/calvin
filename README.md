@@ -72,6 +72,19 @@ calvin plan.md — author: agent   # an agent answers
 
 [`SKILL.md`](SKILL.md) is the whole product. [`examples/sample-session.md`](examples/sample-session.md) shows two full sessions on the example files beside it. [`PRD.md`](PRD.md), [`DESIGN.md`](DESIGN.md), [`PLAN.md`](PLAN.md), and [`HOOKS.md`](HOOKS.md) are the design history. [`hooks/`](hooks/) holds an optional Claude Code reminder hook (see HOOKS.md H2).
 
+## Releases
+
+Versions are automatic. Commit messages follow [Conventional Commits](https://www.conventionalcommits.org):
+
+| Prefix | Effect |
+|--------|--------|
+| `fix:` | patch release (0.2.0 → 0.2.1) |
+| `feat:` | minor release (0.2.0 → 0.3.0) |
+| `feat!:` or a `BREAKING CHANGE:` footer | minor while below 1.0, then major |
+| `docs:` `ci:` `chore:` `test:` `refactor:` | no release |
+
+On each push to `main`, [release-please](https://github.com/googleapis/release-please) keeps a release PR up to date. Merging it bumps the version, updates `CHANGELOG.md`, tags `vX.Y.Z` and publishes the GitHub release.
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
