@@ -179,8 +179,8 @@ the author ("calvin plan.md — author: agent"); undeclared = human. A
    back, end with `+N more minor findings — say "full ledger" to see them.` A long document is reported
    whole unless the instruction names a range. Done.
 4. **Rounds** (interactive): ask the round's questions as one batch (≤5) —
-   last round's `(unanswered)` first (they take slots), then the lowest
-   numbers. One decision per question; quote the exact span (`doc`
+   last round's `(unanswered)` first (they take slots), then blockers
+   before minors, lowest number first. One decision per question; quote the exact span (`doc`
    findings name the absence instead). A finding's first question is a
    naive universal challenge; sharpen only by DRILL, built from the
    author's own words. No verdicts inside questions — classification lives
