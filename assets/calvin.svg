@@ -1,42 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Calvin: a stick-figure child dressed as Socrates, with laurel wreath, toga, fake beard and scroll, asking a question">
-  <circle cx="256" cy="256" r="244" fill="#F4EBD9"/>
-  <!-- question bubble -->
-  <path d="M352,130 L322,156 L368,146" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/>
-  <circle cx="394" cy="98" r="56" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5"/>
-  <text x="394" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="78" fill="#C2553A">?</text>
-  <!-- legs and sandals -->
-  <g stroke="#2B2B2B" stroke-width="8" stroke-linecap="round" fill="none">
-    <path d="M214,372 L204,436"/><path d="M250,372 L260,436"/>
-    <path d="M190,440 L212,440"/><path d="M254,440 L278,440"/>
-  </g>
-  <g stroke="#8A5A2B" stroke-width="3.5" stroke-linecap="round">
-    <path d="M198,404 L212,420"/><path d="M212,404 L198,420"/>
-    <path d="M254,404 L268,420"/><path d="M268,404 L254,420"/>
-  </g>
-  <!-- arm holding the scroll -->
-  <path d="M204,262 L170,300 L156,322" fill="none" stroke="#2B2B2B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <g transform="rotate(-18 150 330)">
-    <rect x="112" y="314" width="76" height="30" rx="6" fill="#F2E3BF" stroke="#2B2B2B" stroke-width="4"/>
-    <circle cx="112" cy="329" r="15" fill="#E8D3A2" stroke="#2B2B2B" stroke-width="4"/>
-    <circle cx="188" cy="329" r="15" fill="#E8D3A2" stroke="#2B2B2B" stroke-width="4"/>
-    <path d="M128,324 L170,324 M128,334 L162,334" stroke="#B89A63" stroke-width="3" stroke-linecap="round"/>
-  </g>
-  <!-- toga -->
-  <path d="M202,248 Q232,240 262,248 L292,372 Q232,384 172,372 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M205,252 Q250,300 286,348" fill="none" stroke="#C2553A" stroke-width="15" stroke-linecap="round"/>
-  <path d="M198,300 Q206,336 196,366 M232,316 Q236,346 230,378" fill="none" stroke="#D9D0BF" stroke-width="3" stroke-linecap="round"/>
-  <!-- questioning arm, finger up -->
-  <path d="M260,262 L306,236 L318,192 L318,172" fill="none" stroke="#2B2B2B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- head -->
-  <circle cx="232" cy="158" r="62" fill="#FFFDF8" stroke="#2B2B2B" stroke-width="6"/>
-  <path d="M164.7,138.7 A70,70 0 0 1 222.3,88.7" fill="none" stroke="#5B8C3A" stroke-width="4" stroke-linecap="round"/><path d="M241.7,88.7 A70,70 0 0 1 299.3,138.7" fill="none" stroke="#5B8C3A" stroke-width="4" stroke-linecap="round"/>
-  <ellipse cx="171.4" cy="140.6" rx="13" ry="5.5" transform="rotate(261.0 171.4 140.6)" fill="#5B8C3A"/><ellipse cx="163.4" cy="123.0" rx="13" ry="5.5" transform="rotate(322.0 163.4 123.0)" fill="#5B8C3A"/><ellipse cx="182.4" cy="119.2" rx="13" ry="5.5" transform="rotate(283.0 182.4 119.2)" fill="#5B8C3A"/><ellipse cx="181.5" cy="99.9" rx="13" ry="5.5" transform="rotate(344.0 181.5 99.9)" fill="#5B8C3A"/><ellipse cx="200.5" cy="103.4" rx="13" ry="5.5" transform="rotate(305.0 200.5 103.4)" fill="#5B8C3A"/><ellipse cx="206.9" cy="85.2" rx="13" ry="5.5" transform="rotate(366.0 206.9 85.2)" fill="#5B8C3A"/><ellipse cx="292.6" cy="140.6" rx="13" ry="5.5" transform="rotate(409.0 292.6 140.6)" fill="#5B8C3A"/><ellipse cx="300.6" cy="123.0" rx="13" ry="5.5" transform="rotate(448.0 300.6 123.0)" fill="#5B8C3A"/><ellipse cx="281.6" cy="119.2" rx="13" ry="5.5" transform="rotate(387.0 281.6 119.2)" fill="#5B8C3A"/><ellipse cx="282.5" cy="99.9" rx="13" ry="5.5" transform="rotate(426.0 282.5 99.9)" fill="#5B8C3A"/><ellipse cx="263.5" cy="103.4" rx="13" ry="5.5" transform="rotate(365.0 263.5 103.4)" fill="#5B8C3A"/><ellipse cx="257.1" cy="85.2" rx="13" ry="5.5" transform="rotate(404.0 257.1 85.2)" fill="#5B8C3A"/>
-  <!-- curious face -->
-  <circle cx="212" cy="146" r="6.5" fill="#2B2B2B"/><circle cx="254" cy="146" r="6.5" fill="#2B2B2B"/>
-  <path d="M200,126 Q211,118 222,125 M243,122 Q254,114 266,123" fill="none" stroke="#2B2B2B" stroke-width="4" stroke-linecap="round"/>
-  <!-- fake beard on a string -->
-  <path d="M172,166 Q186,190 196,196 M292,166 Q278,190 268,196" fill="none" stroke="#2B2B2B" stroke-width="2.5"/>
-  <g fill="#ECE8E0" stroke="#2B2B2B" stroke-width="3"><circle cx="205" cy="196" r="17"/><circle cx="232" cy="192" r="18"/><circle cx="259" cy="196" r="17"/><circle cx="196" cy="214" r="15"/><circle cx="268" cy="214" r="15"/><circle cx="212" cy="230" r="17"/><circle cx="232" cy="236" r="18"/><circle cx="252" cy="230" r="17"/><circle cx="232" cy="214" r="20"/></g>
-  <g fill="#ECE8E0"><circle cx="205" cy="196" r="14"/><circle cx="232" cy="192" r="15"/><circle cx="259" cy="196" r="14"/><circle cx="196" cy="214" r="12"/><circle cx="268" cy="214" r="12"/><circle cx="212" cy="230" r="14"/><circle cx="232" cy="236" r="15"/><circle cx="252" cy="230" r="14"/><circle cx="232" cy="214" r="17"/></g>
-  <ellipse cx="232" cy="190" rx="7" ry="9" fill="#2B2B2B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Calvin logo: a child in a laurel wreath and toga, raising a finger, in Greek black-figure style">
+<circle cx="128" cy="128" r="124" fill="#C4562C"/>
+<circle cx="128" cy="128" r="112" fill="none" stroke="#1A1411" stroke-width="5"/>
+<path d="M96,226 L100,196 M126,226 L130,196" stroke="#1A1411" stroke-width="10" stroke-linecap="round"/>
+<path d="M102,130 Q116,122 132,130 L156,202 Q114,212 72,202 Z" fill="#1A1411"/>
+<path d="M104,136 Q124,166 150,190" fill="none" stroke="#C4562C" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M92,170 Q96,186 90,200 M114,176 Q118,190 114,206" fill="none" stroke="#C4562C" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M132,142 L164,118 L168,86" fill="none" stroke="#1A1411" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="116" cy="94" r="38" fill="#1A1411"/>
+<path d="M150,96 Q160,102 152,108" fill="#1A1411"/>
+<path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(82.2 106.3) rotate(225.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(80.1 96.5) rotate(291.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(80.8 86.5) rotate(257.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(84.2 77.1) rotate(323.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(90.1 69.0) rotate(289.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(98.0 62.8) rotate(355.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(107.3 59.1) rotate(321.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(117.3 58.0) rotate(387.0)"/><path d="M0,0 Q11.0,-7.5 22,0 Q11.0,7.5 0,0Z" fill="#1A1411" transform="translate(127.1 59.8) rotate(353.0)"/>
+<path d="M84,80 Q116,62 146,78" fill="none" stroke="#C4562C" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="136" cy="92" r="4.5" fill="#C4562C"/>
+<path d="M131,84 Q137,80 143,84" fill="none" stroke="#C4562C" stroke-width="2.5" stroke-linecap="round"/>
 </svg>
