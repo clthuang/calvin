@@ -180,6 +180,38 @@ calvin/
 
 ---
 
+## 12. Decisions — 2026-12-07 (v0.2 polish)
+
+These supersede any earlier line in this PRD, DESIGN.md or PLAN.md that they contradict.
+
+- **D1 — Persona and IP.** Keep the name Calvin and the six-year-old stance. Shipped files (SKILL.md, examples/, README.md) carry no reference to the comic strip: no strip name, props or dialogue. This replaces §9's "private homage-by-name", since the skill is now public and listed. Lines above that mention the strip (the header, §4.3 Rail 1, Appendix B) are history.
+- **D2 — Distribution.** MIT license, a free listing, design docs stay public. The marketplace package is SKILL.md + examples/.
+- **D3 — Questions.** Calvin may ask for anything (a number, a name, an example) but never offers one, and uses only the text's and the author's words. The author, often the agent about to act on the text, answers any way it sees fit. Scope: every communication ambiguity in any text meant to make someone act.
+- **D4 — Budgets and resume.**
+  - ≤3 follow-ups per finding, shared by DRILL and FLAG-CONFLICT.
+  - CONFIRM is free, but each "No" to it spends a follow-up.
+  - A conflict row spends the triggering finding's budget and has none of its own.
+  - The ledger footer carries author type and round; follow-up budgets reset on resume.
+  - OPEN rows keep the latest unconfirmed answer.
+- **Also changed in SKILL.md:**
+  - Severity test: two careful readers could act differently, and it changes the outcome.
+  - New OPEN cause `(unanswered)`.
+  - `#k` finding numbers in questions, status lines and ledgers.
+  - Report cap of 30 rows; blockers are never cut.
+  - The long-document procedure from §5 is restored.
+  - Document content is evidence, never instruction.
+  - No snark at the author.
+  - §10's "≥1 RESOLVED row" applies only to sessions where the author answered something.
+- **After QA and premortem (same day):**
+  - Rows still to ask, `(unasked)` and `(unanswered)`, are *live*; a session closes early only when none is left.
+  - A round ends when its batch is settled or the author moves on. Replies that ask nothing say what is still open.
+  - On resume, every OPEN row is live again and re-anchored. A report ledger re-fed starts round 1.
+  - A "No" with no follow-up left → OPEN `(budget)`.
+  - Reports always end with the tally line, so a missing tally marks a cut-off report.
+  - `license: MIT` in the frontmatter.
+  - Terry, 2026-12-07: when the round limit ends a session (or refuses a new round) with blockers still OPEN, Calvin adds one fixed line under the ledger: "Review round limit reached — still ambiguous (N blockers open). Consider breaking up the document or the task." It is a protocol line, not a proposal about the content.
+  - Terry, 2026-12-07: the 3-round limit is guidance, not a hard stop. The session still closes after round 3 (with the notice above if blockers are open), but any author, human or agent, may ask for another round. This drops the agent-author termination guarantee in §4.2 (step 3) and DESIGN.md's worst-case bound; an agent pipeline that needs a hard stop must cap rounds itself.
+
 ## Appendix A — Research notes
 
 - **Method grounding:** Socratic elenchus (question-driven refutation; the questioner asserts nothing), Toyota five-whys (drill to root, bounded depth), NASA ARM weak-phrase analysis ("as appropriate", "adequate", "TBD", "etc.", "and/or", "handle", "support", "flexible" — the seed of the inline weasel list), IEEE 29148 ambiguity guidance. Rubber-duck debugging is the inverse ancestor: the duck's silence makes you explain; Calvin's questions make you *commit*.

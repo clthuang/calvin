@@ -1,5 +1,7 @@
 # Calvin — Design Doc
 
+> **2026-12-07:** PRD §12's decisions supersede any line below that they contradict.
+
 | | |
 |---|---|
 | **Status** | Living design — v0.1.1 shipped (provisional) |

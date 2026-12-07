@@ -1,5 +1,7 @@
 # Calvin v0.1 — Implementation Plan
 
+> **2026-12-07:** PRD §12's decisions supersede any line below that they contradict.
+
 **Executor note:** each phase is self-contained and runnable in a fresh context. Normative sources: `PRD.md` v3.1 (what/why) · `DESIGN.md` (how) · this file (do); on conflict the higher layer wins: PRD > DESIGN > PLAN. Canonical role term: **the author** (the content producer adjudicating questions — Terry here). Working dir: `/Users/terry/projects/calvin`.
 
 ---
@@ -159,5 +161,7 @@ Commit + push to `main`; update memory charter; hand Terry the adjudication queu
 | 2026-08-28 | stance | Ask-from-ignorance rewrite (approved: full ignorance) — SKILL.md stance block + Rail 2 + step-4 first-question/tone rules; all modeled examples naive-ized (transcript, README, PRD §3/App B) | validator ✓; regression on analysis fixture: openers all kit-shaped (ground/define/bound/trace), zero imported frames, zero format demands, schema holds |
 
 | 2026-08-28 | panel | 3-agent holistic review (coherence · live behavior on 2 novel fixtures · fresh-eyes cold read) | product coherent, paper trail 2/3 converted; live: 25/27 stance-clean, 7/7 planted defects found; all 3 tiers of fixes approved + applied — PRD stance→§2 as law, Rail 6 + enumeration gate, invariant I6, worked-round example, `doc` citation, batch semantics, post-close stand-down, why-floor |
+| 2026-12-07 | v0.2 polish | Claude Code (Opus 5.5 subagents reading the worktree SKILL.md): reports on export-spec, analysis-spec, PRD.md; scripted interactive session (DRILL ×3, free CONFIRM, FLAG-CONFLICT budget, deflection, ambiguous skip, stop) + agent-author resume refusing round 4; Codex premortem | reports pass (one missing tally); interactive pass except early round close; 8 premortem findings fixed in text (#7 partly: blockers stay uncapped; a missing tally marks a cut-off report). Re-run green: tally, round end, agent cap on resume, resume after a doc edit. Not run: report re-fed as round 1, third CONFIRM "No". Details: system_manager/calvin-polish-qa-plan-20261207.md |
+| 2026-12-07 | round limit | Terry: round-limit notice under the round-3 ledger; 3 rounds become guidance (any author may ask for more) | notice printed with the round-3 ledger, count right; agent author granted round 4. Details: system_manager/calvin-polish-qa-plan-20261207.md |
 
 U3/U4 executors: append one row per run.
