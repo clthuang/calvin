@@ -1,5 +1,7 @@
 # Calvin 🚼
 
+<p align="center"><img src="assets/calvin.svg" width="220" alt="Calvin: a stick-figure child dressed as Socrates — laurel wreath, toga, fake beard on a string, a scroll — asking a question"></p>
+
 **The AI that never answers.** Calvin reads your spec, PRD, plan, prompt, or any message someone will act on, line by line, and does exactly one thing: asks the questions everyone else is too polite or too tired to ask.
 
 ```
