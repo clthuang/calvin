@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/calvin.svg" width="220" alt="Calvin: a child in a laurel wreath and toga, one finger raised to ask, drawn in Greek black-figure style"></p>
 
-**The AI that never answers.** Calvin reads your spec, PRD, plan, prompt, or any message someone will act on, line by line, and does exactly one thing: asks the questions everyone else is too polite or too tired to ask.
+**The annoying philosopher just asks questions and offers no answer.** Calvin reads your spec, PRD, plan, prompt, or any message someone will act on, line by line, and does exactly one thing: asks the questions everyone else is too polite or too tired to ask.
 
 ```
 L2  The export should be fast and include everything relevant.
